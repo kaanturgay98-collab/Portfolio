@@ -1,3 +1,5 @@
+![Kaan Turgay – Data & Business Analytics Portfolio](portfolio-cover.svg)
+
 #  Kaan Turgay – Data & Business Analytics Portfolio
 
 Bu repository, Data Analysis, Business Analytics, CRM, QDA, Python, R ve Smart Manufacturing (Project X & Y) alanlarındaki projelerimi içeren profesyonel portföy çalışmamdır.
