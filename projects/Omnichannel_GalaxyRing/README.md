@@ -1,3 +1,5 @@
+![Galaxy Ring — Omnichannel Marketing](galaxy-ring-cover.svg)
+
 # 📱 Omnichannel Marketing Strategy – Samsung Galaxy Ring  
 **Full Campaign Design | Politecnico di Milano – 2024/2025**
 
