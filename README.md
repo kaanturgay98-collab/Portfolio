@@ -1,6 +1,7 @@
 ![Kaan Turgay – Data & Business Analytics Portfolio](portfolio-cover.svg)
 
-#  Kaan Turgay – Data & Business Analytics Portfolio
+# Kaan Turgay – Data & AI Solutions Engineer
+**Business Analytics • Data Engineering • Applied AI**
 
 Bu repository, Data Analysis, Business Analytics, CRM, QDA, Python, R ve Smart Manufacturing (Project X & Y) alanlarındaki projelerimi içeren profesyonel portföy çalışmamdır.
 
