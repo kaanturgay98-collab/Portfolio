@@ -1,0 +1,26 @@
+
+      <svg
+        width="854"
+        height="220"
+        viewBox="0 0 854 220"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <style>
+      .text {   font-size: 44px;   font-weight: 700;   font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;  } .desc {   font-size: 18px;   font-weight: 500;   font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;  } 
+      .text, .desc {   animation: fadeIn 1.2s ease-in-out forwards;  } @keyframes fadeIn {   from {     opacity: 0;   }   to {     opacity: 1;   }  } 
+    </style>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 854 220"
+        >
+          <defs>
+              <linearGradient id="linear" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#310c22"/><stop offset="100%" stop-color="#aa3045"/>
+              </linearGradient>
+            </defs>
+          <path fill="url(#linear)"  fill-opacity="1" d="m 0 0 l 0 220 l 854 0 l 0 -220 z"></path>
+        </svg>
+         <text text-anchor="middle" dominant-baseline="middle" x="50%" y="50%" class="text" style="fill:#ffffff;" stroke="#none" stroke-width="1" >Campari BI Analysis</text>
+        <text text-anchor="middle" dominant-baseline="middle" x="50%" y="70%" class="desc" style="fill:#ffffff;">Power BI | KPIs | Benchmarking</text>
+      </svg>
+    
