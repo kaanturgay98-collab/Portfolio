@@ -1,4 +1,4 @@
-![Kaan Turgay – Data & AI Solutions Engineer](portfolio-cover.svg)
+![Kaan Turgay – Data & AI Solutions Engineer](https://raw.githubusercontent.com/kaanturgay98-collab/Portfolio/2351ced/portfolio-cover.svg)
 
 # Kaan Turgay – Data & AI Solutions Engineer
 **Business Analytics • Data Engineering • Applied AI**
