@@ -1,4 +1,6 @@
-Campari BI Analysis — Advanced Performance Measurement
+![Campari BI Analysis cover](campari-cover.svg)
+
+# Campari BI Analysis — Advanced Performance Measurement
 
 Power BI • Data Modeling • KPI Engineering • Benchmarking • Social Media Analytics
 
