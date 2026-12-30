@@ -1,4 +1,4 @@
-![Kaan Turgay – Data & Business Analytics Portfolio](portfolio-cover.svg)
+![Kaan Turgay – Data & AI Solutions Engineer](portfolio-cover.svg)
 
 # Kaan Turgay – Data & AI Solutions Engineer
 **Business Analytics • Data Engineering • Applied AI**
