@@ -1,3 +1,5 @@
+![CRM Analytics cover](crm-cover.svg)
+
 # 📌 CRM Analytics – RFM, Market Basket Analysis, Churn Prediction & KPIs
 
 This project contains a complete Customer Analytics pipeline, including segmentation, behavior analysis, retention modeling, and performance measurement.  
