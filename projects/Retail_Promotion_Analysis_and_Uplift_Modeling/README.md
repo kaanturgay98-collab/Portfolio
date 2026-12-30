@@ -1,6 +1,9 @@
-🛒 Retail Promotion Analysis & Uplift Modeling
+![Retail Promotion Analytics cover](retail-cover.svg)
+
+# 🛒 Retail Promotion Analysis & Uplift Modeling
 Advanced analytics case study combining EDA, segmentation, ML forecasting, and uplift modeling for smarter promotion decisions.
-📌 Overview
+
+## 📌 Overview
 
 This project explores the effectiveness of retail promotions through:
 
