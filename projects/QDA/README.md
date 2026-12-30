@@ -1,4 +1,6 @@
-QDA – Quality Data Analysis Project
+![Quality Data Analysis cover](qda-cover.svg)
+
+# QDA – Quality Data Analysis Project
 Phase 1 & Phase 2 | SPC, PCA, ARIMA, Multivariate Control, Capability Analysis
 
 Bu proje, Politecnico di Milano – Quality Data Analysis (QDA) dersi kapsamında geliştirilmiş, istatistiksel kalite kontrol, çok değişkenli analiz, zaman serisi modelleme ve endüstriyel veri tanıma süreçlerini gösteren kapsamlı bir çalışmadır.
